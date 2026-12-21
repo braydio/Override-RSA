@@ -7,7 +7,7 @@ dspac_invest_api==0.1.3
 fennel-invest-api==1.2.0
 fidelity-api==0.0.12
 firstrade==0.0.33
-GitPython==3.1.44
+GitPython==3.2.1
 nodriver==0.48.0
 -e git+https://github.com/MaxxRK/playwright_stealth@64856026a91e85f7639c17ddc9cad42496233da9#egg=playwright_stealth
 public-invest-api==1.3.5
