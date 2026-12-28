@@ -1,7 +1,7 @@
 # Nelson Dane
 
 # Build from python slim image
-FROM python:3.14-slim
+FROM python:3.15-slim
 
 # Set ENV variables
 ENV TZ=America/New_York
